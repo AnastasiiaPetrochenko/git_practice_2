@@ -1,5 +1,7 @@
-﻿Line 1 updated in git_1
+Line 1 updated in git_1
 Line 2 updated in git_1
+Line 1 updated in git_2
+Line 2 updated in git_2
 Second file line 3
 Second file line 4
 Second file line 5
